@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
     </head>
     <body>
-        <h1>Listagem de Contatos</h1>
+        <h1>Listagem de Produtos</h1>
         @foreach($products as $product)
         <div>
             <p>{{ $product->name }}</p>
